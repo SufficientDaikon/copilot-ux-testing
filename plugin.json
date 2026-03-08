@@ -1,0 +1,14 @@
+{
+  "name": "copilot-ux-testing",
+  "description": "UX testing agent that validates frontend implementations against UX specs with E2E tests, accessibility audits, and responsive checks. Part of the sdd-vscode-agents collection.",
+  "version": "1.0.0",
+  "author": { "name": "SufficientDaikon" },
+  "license": "MIT",
+  "homepage": "https://github.com/SufficientDaikon/copilot-ux-testing",
+  "repository": "https://github.com/SufficientDaikon/copilot-ux-testing",
+  "keywords": ["ux-testing", "e2e", "accessibility", "responsive", "quality-assurance"],
+  "category": "Testing",
+  "tags": ["sdd-vscode-agents"],
+  "agents": "agents/",
+  "hooks": "hooks.json"
+}
