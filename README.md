@@ -1,71 +1,63 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/VS%20Code%20Copilot%20Agent-UX%20Tester-A177FE?style=for-the-badge&logo=github-copilot&logoColor=white" />
+
 # copilot-ux-testing
 
-> **Part of [sdd-vscode-agents](https://github.com/SufficientDaikon/sdd-vscode-agents)** — install the full collection for the complete SDD pipeline + UI/UX lifecycle.
+*Validates implemented frontend against UX specifications with automated testing.*
 
-A VS Code Copilot agent plugin that validates implemented frontend against UX specifications with E2E testing, accessibility audits, and usability scoring.
+[![Part of SDD Agent Suite](https://img.shields.io/badge/Part%20of-SDD%20Agent%20Suite-A177FE?style=flat-square)](https://github.com/SufficientDaikon/sdd-vscode-agents)
 
-## What it does
+</div>
 
-The **ux-testing** agent runs comprehensive UX validation:
-- E2E flow testing against user journey maps
-- Accessibility audits (WCAG 2.1 AA compliance)
-- Responsive testing at all breakpoints from wireframes
-- Interaction state verification against UX spec
-- Performance assessment (Core Web Vitals)
-- Cognitive load and usability scoring
+---
 
-## Hooks included
+## What It Does
 
-| Hook | Event | What it does |
-|------|-------|-------------|
-| **Spec detection** | `SessionStart` | Auto-detects package.json (frontend), UX spec, and IA document for test planning |
-| **Test report** | `Stop` | Surfaces the test report summary with critical, major, and minor issues |
+The **UX Testing** agent validates that the implemented frontend faithfully reproduces the UX specifications. It runs end-to-end flow tests, accessibility audits, responsive checks, interaction state verification, and performance assessments.
 
-## Install
+It goes beyond traditional testing by checking UX-specific criteria: Are transitions smooth? Do loading states appear correctly? Does form validation match the spec? Are all keyboard navigation paths working? Is the responsive behavior correct at every breakpoint?
 
-### Via Copilot CLI
-```bash
-copilot plugin install SufficientDaikon/copilot-ux-testing
-```
+The test results map directly back to UX specification requirements, making it easy to identify exactly which interaction behaviors, accessibility requirements, or responsive rules need attention.
 
-### Via VS Code settings
+## Features
 
-Clone the repo and add to your `settings.json`:
-```json
-"chat.plugins.paths": {
-    "/path/to/copilot-ux-testing": true
-}
-```
+- ✅ End-to-end user flow testing against UX specs
+- ✅ Automated accessibility audits (WCAG compliance)
+- ✅ Responsive behavior verification across breakpoints
+- ✅ Interaction state and transition testing
 
-### Via local path
-```bash
-git clone https://github.com/SufficientDaikon/copilot-ux-testing.git
-copilot plugin install ./copilot-ux-testing
-```
+## Installation
+
+1. Install the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) extension
+2. Open VS Code Copilot Chat
+3. Use `@ux-testing` to invoke this agent
 
 ## Usage
 
-Switch to the **ux-testing** agent in VS Code chat, then:
 ```
-Run UX testing against the ux-spec.md
-```
-**Expected output**: A ux-test-report.md with test results, accessibility audit, and usability scores.
-
-## Pipeline position
-
-```
-frontend-impl -> **ux-testing** (final phase)
+@ux-testing Test the dashboard implementation against the UX specification
 ```
 
-## Full collection
+## Part of the SDD Agent Suite
 
-This agent works best as part of the full SDD + UI/UX pipeline. Install all 13 agents:
+This agent is one of 13 specialized Copilot Chat participants in the [SDD VS Code Agents](https://github.com/SufficientDaikon/sdd-vscode-agents) ecosystem.
 
-```bash
-copilot plugin install SufficientDaikon/sdd-vscode-agents
-```
-
-See the [full collection](https://github.com/SufficientDaikon/sdd-vscode-agents) for documentation and the complete agent list.
+| Agent | Role |
+|---|---|
+| **spec-writer** | Specification Architect |
+| **implementer** | Implementation Engineer |
+| **reviewer** | Compliance Reviewer |
+| **packager** | Package Engineer |
+| **ui-lifecycle-master** | UI Lifecycle Orchestrator |
+| **ux-research** | UX Researcher |
+| **info-arch** | Information Architect |
+| **wireframe** | Wireframe Designer |
+| **ui-design** | Visual Designer |
+| **ux-design** | UX Designer |
+| **frontend-impl** | Frontend Engineer |
+| **design-reviewer** | Design Reviewer |
+| **ux-testing** | UX Tester |
 
 ## License
 
